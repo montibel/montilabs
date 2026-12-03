@@ -111,7 +111,13 @@
     .menu a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .35s cubic-bezier(.2,.7,.2,1); }
     .menu a:hover { color: var(--ink); }
     .menu a:hover::after { transform: scaleX(1); }
-    @media (max-width: 640px) { .menu .opt { display: none; } }
+    .menu a[aria-current="page"] { color: var(--ink); }
+    .menu a[aria-current="page"]::after { transform: scaleX(1); }
+    @media (max-width: 760px) {
+      .top .wrap { flex-wrap: wrap; gap: 14px; padding-top: 16px; padding-bottom: 14px; }
+      .menu { width: 100%; justify-content: space-between; gap: 10px; }
+      .menu a { font-size: 11px; letter-spacing: .05em; white-space: nowrap; }
+    }
 
     /* Hero */
     .hero .wrap { padding-top: clamp(64px, 11vw, 160px); padding-bottom: clamp(40px, 6vw, 72px); }
@@ -154,20 +160,6 @@
     @media (max-width: 860px) {
       .case-media, .case:nth-of-type(even) .case-media, .case-info, .case:nth-of-type(even) .case-info { grid-column: 1 / -1; grid-row: auto; }
     }
-
-    /* Índice */
-    .index { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
-    .index a { display: grid; grid-template-columns: minmax(0, 1fr) 220px 120px; gap: 24px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--line); text-decoration: none; transition: padding .35s cubic-bezier(.2,.7,.2,1), color .2s; }
-    .index a:hover { padding-left: 14px; color: var(--accent); }
-    .index .n { font-family: var(--serif); color: var(--muted); font-size: 18px; }
-    .index .t { font-family: var(--serif); font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; }
-    .index .c, .index .y { font-size: 14px; color: var(--ink-2); }
-    .index .y { text-align: right; }
-    @media (max-width: 760px) { .index a { grid-template-columns: minmax(0, 1fr) auto; } .index .c { display: none; } }
-    .peek { position: fixed; left: 0; top: 0; width: 280px; aspect-ratio: 16 / 10; pointer-events: none; z-index: 30; opacity: 0; transform: translate(-50%, -50%) scale(.92); transition: opacity .25s, transform .25s; overflow: hidden; }
-    .peek.on { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-    .peek img { width: 100%; height: 100%; object-fit: cover; }
-    @media (hover: none) { .peek { display: none; } }
 
     /* Servicios */
     .services { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 24px; }
@@ -212,7 +204,7 @@
     .hero h1 .ln:nth-child(2) > span { animation-delay: .08s; }
     .hero h1 .ln:nth-child(3) > span { animation-delay: .16s; }
     @keyframes up { from { transform: translateY(105%); } to { transform: none; } }
-    @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } .hero h1 .ln > span { animation: none; } .case-media img, .index a { transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } .hero h1 .ln > span { animation: none; } .case-media img { transition: none; } }
   
 
     /* Botón de pausa del reel */
@@ -229,13 +221,14 @@
   <body>
   <header class="top">
     <div class="wrap">
-      <a class="skip" href="#trabajo">Ir al trabajo</a>
+      <a class="skip" href="#trabajo">Ir a los videos</a>
   <a href="./" class="brand" aria-label="montilabs, inicio">montilabs<i>.</i></a>
       <nav class="menu" aria-label="Principal">
-        <a href="#trabajo">Trabajo</a>
-        <a href="#servicios" class="opt">Servicios</a>
+        <a href="/" aria-current="page">Videos</a>
+        <a href="/portafolio-3d/">Portafolio 3D</a>
+        <a href="/e-learning/">E-learning</a>
         <a href="#contacto">Contacto</a>
-        <a href="/en/" lang="en" hreflang="en" class="opt">EN</a>
+        <a href="/en/" lang="en" hreflang="en" class="lang">EN</a>
       </nav>
     </div>
   </header>
@@ -264,7 +257,7 @@
     <section id="trabajo">
       <div class="wrap">
         <div class="sec-head rv">
-          <span class="label">Trabajo seleccionado</span>
+          <span class="label">Videos</span>
           <h2>Proyectos <em>recientes</em></h2>
         </div>
 
@@ -304,15 +297,15 @@
           </div>
         </a>
 
-        <a class="case rv" href="ley-karin/">
+        <a class="case rv" href="assets/videos/ley-karin-introduccion.mp4?v=2" data-video data-title="Ley Karin">
           <div class="case-media"><img src="assets/screenshots/ley-karin.jpg?v=2" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
               <h3>Ley Karin</h3>
-              <p>Módulo interactivo con video y casos prácticos.</p>
+              <p>Video animado sobre la ley.</p>
               <div class="tools"><svg viewBox="0 0 24 24" role="img" aria-label="After Effects"><title>After Effects</title><rect x="1.5" y="4" width="21" height="16" fill="#9999FF"/><path fill="#00005B" d="M8.54 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.13.51-.29.98-.44 1.4h2.54c-.06-.21-.14-.46-.23-.72-.09-.27-.18-.56-.27-.86zm8.58-.29c-.55-.03-1.07.26-1.33.76-.12.23-.19.47-.22.72h2.109c.26 0 .45 0 .57-.01.08-.01.16-.03.23-.08v-.1c0-.13-.021-.25-.061-.37-.178-.56-.708-.94-1.298-.92zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.04 16.511h-2.09c-.07.01-.14-.041-.16-.11l-.82-2.4H5.92l-.76 2.36c-.02.09-.1.15-.19.14H3.09c-.11 0-.14-.06-.11-.18L6.2 7.39c.03-.1.06-.19.1-.31.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.07 0 .12.03.13.08l3.65 10.25c.03.11.001.161-.1.161zm7.851-3.991c-.021.189-.031.33-.041.42-.01.07-.069.13-.14.13-.06 0-.17.01-.33.021-.159.02-.35.029-.579.029-.23 0-.471-.04-.73-.04h-3.17c.039.31.14.62.31.89.181.271.431.48.729.601.4.17.841.26 1.281.25.35-.011.699-.04 1.039-.11.311-.039.61-.119.891-.23.05-.039.08-.02.08.08v1.531c0 .039-.01.08-.021.119-.021.03-.04.051-.069.07-.32.14-.65.24-1 .3-.471.09-.94.13-1.42.12-.761 0-1.4-.12-1.92-.35-.49-.211-.921-.541-1.261-.95-.319-.39-.55-.83-.69-1.31-.14-.471-.209-.961-.209-1.461 0-.539.08-1.07.25-1.59.16-.5.41-.96.75-1.37.33-.4.739-.72 1.209-.95.471-.23 1.03-.31 1.67-.31.531-.01 1.06.09 1.55.31.41.18.77.45 1.05.8.26.34.47.72.601 1.14.129.4.189.81.189 1.22 0 .24-.01.45-.019.64z"/></svg></div>
             </div>
-            <div class="case-foot"><span class="label">E-learning</span><span class="more">Probar</span></div>
+            <div class="case-foot"><span class="label">Motion design</span><span class="more">Ver video</span></div>
           </div>
         </a>
 
@@ -328,33 +321,18 @@
           </div>
         </a>
 
-        <a class="case rv" href="joyeria/#solitario">
-          <div class="case-media"><img src="assets/screenshots/joyeria-solitario.jpg" alt="" loading="lazy" /></div>
+        <a class="case rv" href="assets/videos/companycare-agendar-asesoria.mp4" data-video data-title="Agendar una asesoría">
+          <div class="case-media"><img src="assets/screenshots/companycare-agendar-asesoria.jpg" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
-              <h3>Anillo de oro</h3>
-              <div class="tools"><svg viewBox="0 0 24 24" role="img" aria-label="Blender"><title>Blender</title><ellipse cx="15.75" cy="14.6" rx="5" ry="4.7" fill="#fff"/><path fill="#EA7600" d="M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.552-3.797-1.538a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.626"/><path fill="#265787" d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152z"/></svg></div>
+              <h3>Agendar una asesoría</h3>
+              <p>Videotutorial para agendar una asesoría.</p>
+              <div class="tools"><svg viewBox="0 0 24 24" role="img" aria-label="Premiere Pro"><title>Premiere Pro</title><rect x="1.5" y="4" width="21" height="16" fill="#9999FF"/><path fill="#00005B" d="M10.15 8.42a2.93 2.93 0 00-1.18-.2 13.9 13.9 0 00-1.09.02v3.36l.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03a1.45 1.45 0 00-.93-1.46zM19.75.3H4.25A4.25 4.25 0 000 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.09 11.65c-.4.56-.96.98-1.61 1.22-.68.25-1.43.34-2.25.34l-.5-.01-.43-.01v3.21a.12.12 0 01-.11.14H5.82c-.08 0-.12-.04-.12-.13V6.42c0-.07.03-.11.1-.11l.56-.01.76-.02.87-.02.91-.01c.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.15.42.23.85.23 1.3 0 .86-.2 1.57-.6 2.13zm6.82-3.15v1.95c0 .08-.05.11-.16.11a4.35 4.35 0 00-1.92.37c-.19.09-.37.21-.51.37v5.1c0 .1-.04.14-.13.14h-1.97a.14.14 0 01-.16-.12v-5.58l-.01-.75-.02-.78c0-.23-.02-.45-.04-.68a.1.1 0 01.07-.11h1.78c.1 0 .18.07.2.16a3.03 3.03 0 01.13.92c.3-.35.67-.64 1.08-.86a3.1 3.1 0 011.52-.39c.07-.01.13.04.14.11v.04z"/></svg><svg viewBox="0 0 24 24" role="img" aria-label="After Effects"><title>After Effects</title><rect x="1.5" y="4" width="21" height="16" fill="#9999FF"/><path fill="#00005B" d="M8.54 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.13.51-.29.98-.44 1.4h2.54c-.06-.21-.14-.46-.23-.72-.09-.27-.18-.56-.27-.86zm8.58-.29c-.55-.03-1.07.26-1.33.76-.12.23-.19.47-.22.72h2.109c.26 0 .45 0 .57-.01.08-.01.16-.03.23-.08v-.1c0-.13-.021-.25-.061-.37-.178-.56-.708-.94-1.298-.92zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.04 16.511h-2.09c-.07.01-.14-.041-.16-.11l-.82-2.4H5.92l-.76 2.36c-.02.09-.1.15-.19.14H3.09c-.11 0-.14-.06-.11-.18L6.2 7.39c.03-.1.06-.19.1-.31.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.07 0 .12.03.13.08l3.65 10.25c.03.11.001.161-.1.161zm7.851-3.991c-.021.189-.031.33-.041.42-.01.07-.069.13-.14.13-.06 0-.17.01-.33.021-.159.02-.35.029-.579.029-.23 0-.471-.04-.73-.04h-3.17c.039.31.14.62.31.89.181.271.431.48.729.601.4.17.841.26 1.281.25.35-.011.699-.04 1.039-.11.311-.039.61-.119.891-.23.05-.039.08-.02.08.08v1.531c0 .039-.01.08-.021.119-.021.03-.04.051-.069.07-.32.14-.65.24-1 .3-.471.09-.94.13-1.42.12-.761 0-1.4-.12-1.92-.35-.49-.211-.921-.541-1.261-.95-.319-.39-.55-.83-.69-1.31-.14-.471-.209-.961-.209-1.461 0-.539.08-1.07.25-1.59.16-.5.41-.96.75-1.37.33-.4.739-.72 1.209-.95.471-.23 1.03-.31 1.67-.31.531-.01 1.06.09 1.55.31.41.18.77.45 1.05.8.26.34.47.72.601 1.14.129.4.189.81.189 1.22 0 .24-.01.45-.019.64z"/></svg></div>
             </div>
-            <div class="case-foot"><span class="label">Diseño 3D</span><span class="more">Ver pieza</span></div>
+            <div class="case-foot"><span class="label">CompanyCare · Video</span><span class="more">Ver video</span></div>
           </div>
         </a>
 
-        <div class="sec-head rv">
-          <span class="label">Índice</span>
-          <h2>Todo el <em>trabajo</em></h2>
-        </div>
-        <ul class="index rv">
-          <li><a href="assets/videos/coca-cola-animacion-producto.mp4?v=2" data-video data-title="Lata en movimiento" data-peek="assets/screenshots/coca-cola-animacion-producto.jpg?v=2"><span class="t">Lata en movimiento</span><span class="c">Animación de producto</span><span class="y">Video</span></a></li>
-          <li><a href="assets/videos/tv-90.mp4" data-video data-title="TV 90" data-peek="assets/screenshots/tv-90.jpg"><span class="t">TV 90</span><span class="c">Motion design</span><span class="y">Video</span></a></li>
-          <li><a href="assets/videos/atn-hitos.mp4?v=2" data-video data-title="Hitos ATN" data-peek="assets/screenshots/atn-hitos.jpg?v=2"><span class="t">Hitos ATN</span><span class="c">Motion design</span><span class="y">Video</span></a></li>
-          <li><a href="assets/videos/metlife-portal-intermediarios.mp4" data-video data-title="Portal de Intermediarios" data-peek="assets/screenshots/metlife-portal-intermediarios.jpg"><span class="t">Portal de Intermediarios</span><span class="c">MetLife · Videotutorial</span><span class="y">Video</span></a></li>
-          <li><a href="assets/videos/companycare-agendar-asesoria.mp4" data-video data-title="Agendar una asesoría" data-peek="assets/screenshots/companycare-agendar-asesoria.jpg"><span class="t">Agendar una asesoría</span><span class="c">CompanyCare · Videotutorial</span><span class="y">Video</span></a></li>
-          <li><a href="ley-karin/" data-peek="assets/screenshots/ley-karin.jpg?v=2"><span class="t">Ley Karin</span><span class="c">E-learning</span><span class="y">Demo</span></a></li>
-          <li><a href="tecnicas-de-comunicacion/" data-peek="assets/screenshots/tecnicas-de-comunicacion.jpg"><span class="t">Técnicas de comunicación</span><span class="c">E-learning</span><span class="y">Demo</span></a></li>
-          <li><a href="fintech/" data-peek="assets/screenshots/fintech-hf.jpg"><span class="t">Tutorial Banca Digital</span><span class="c">UX/UI</span><span class="y">Demo</span></a></li>
-          <li><a href="joyeria/#solitario" data-peek="assets/screenshots/joyeria-solitario.jpg"><span class="t">Anillo de oro</span><span class="c">Diseño 3D</span><span class="y">3D</span></a></li>
-          <li><a href="joyeria/#halo" data-peek="assets/screenshots/joyeria-halo.jpg"><span class="t">Anillo de oro blanco</span><span class="c">Diseño 3D</span><span class="y">3D</span></a></li>
-        </ul>
       </div>
     </section>
 
@@ -396,8 +374,6 @@
     <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
   </a>
 
-  <div class="peek" aria-hidden="true"><img alt="" /></div>
-
   <dialog class="player" id="player" aria-labelledby="player-title">
     <div class="player-head"><h3 id="player-title"></h3><button type="button" data-close>Cerrar ✕</button></div>
     <video controls playsinline preload="none"></video>
@@ -412,16 +388,6 @@
         entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
       }, { rootMargin: '0px 0px -8% 0px' });
       els.forEach(function (e) { io.observe(e); });
-    })();
-
-    // Vista previa flotante en el índice
-    (function () {
-      var peek = document.querySelector('.peek'), img = peek.querySelector('img');
-      document.querySelectorAll('[data-peek]').forEach(function (a) {
-        a.addEventListener('mouseenter', function () { img.src = a.dataset.peek; peek.classList.add('on'); });
-        a.addEventListener('mouseleave', function () { peek.classList.remove('on'); });
-      });
-      window.addEventListener('mousemove', function (e) { peek.style.left = (e.clientX + 170) + 'px'; peek.style.top = e.clientY + 'px'; });
     })();
 
     // Reproductor de video

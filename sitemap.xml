@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/" />
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,9 +14,45 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/" />
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/portafolio-3d/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/portafolio-3d/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/3d-portfolio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/portafolio-3d/" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/3d-portfolio/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/portafolio-3d/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/3d-portfolio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/portafolio-3d/" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/e-learning/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/e-learning/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/e-learning/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/e-learning/" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/e-learning/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/e-learning/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/e-learning/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/e-learning/" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://montilabs.cl/fintech/</loc>
