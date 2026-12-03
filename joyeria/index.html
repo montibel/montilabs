@@ -63,7 +63,6 @@
     .menu a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .35s cubic-bezier(.2,.7,.2,1); }
     .menu a:hover { color: var(--ink); }
     .menu a:hover::after { transform: scaleX(1); }
-    @media (max-width: 640px) { .menu .opt { display: none; } }
 
     /* Hero */
     .hero .wrap { padding-top: clamp(64px, 10vw, 144px); padding-bottom: clamp(40px, 6vw, 72px); }
@@ -133,8 +132,6 @@
       <div class="wrap">
         <a href="/" class="brand" aria-label="montilabs, inicio">montilabs<i>.</i></a>
         <nav class="menu" aria-label="Principal">
-          <a href="#solitario" class="opt">Oro</a>
-          <a href="#halo" class="opt">Oro blanco</a>
           <a href="/portafolio-3d/">Portafolio 3D</a>
           <a href="#contacto">Contacto</a>
         </nav>
@@ -228,7 +225,7 @@
         <button type="button" class="modal-close" data-close>Cerrar</button>
       </div>
       <div class="viewer-box" id="viewer-box"></div>
-      <p class="viewer-hint">Arrastra para girar y usa la rueda o pellizca para acercar. El diamante en tiempo real es una aproximación; los renders muestran el acabado final.</p>
+      <p class="viewer-hint">Arrastra para girar.</p>
     </dialog>
 
     <dialog class="modal" id="zoom" aria-label="Imagen ampliada">
