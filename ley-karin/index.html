@@ -16,14 +16,14 @@
   <meta property="og:url" content="https://montilabs.cl/ley-karin/"/>
   <meta property="og:title" content="Ley Karin — Montilabs"/>
   <meta property="og:description" content="Demo de Montilabs: módulo de capacitación sobre la Ley Karin (N° 21.643), qué protege, qué no es acoso y cómo funciona el protocolo."/>
-  <meta property="og:image" content="https://montilabs.cl/assets/screenshots/ley-karin.jpg"/>
+  <meta property="og:image" content="https://montilabs.cl/assets/screenshots/ley-karin.jpg?v=2"/>
   <meta property="og:locale" content="es_CL"/>
   <meta property="og:site_name" content="Montilabs"/>
 
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Ley Karin — Montilabs"/>
   <meta name="twitter:description" content="Demo de Montilabs: módulo de capacitación sobre la Ley Karin (N° 21.643), qué protege, qué no es acoso y cómo funciona el protocolo."/>
-  <meta name="twitter:image" content="https://montilabs.cl/assets/screenshots/ley-karin.jpg"/>
+  <meta name="twitter:image" content="https://montilabs.cl/assets/screenshots/ley-karin.jpg?v=2"/>
 
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <style>
@@ -59,9 +59,6 @@
     .layout { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 24px; align-items: start; }
     .player { position: relative; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 12px; background: var(--sand); }
     .player video { display: block; width: 100%; height: 100%; }
-    /* Vuelve clicable el botón "Continuar al quiz" que aparece dentro del video. */
-    .video-hit { position: absolute; left: 61.5%; top: 68.5%; width: 23.8%; height: 9.4%; padding: 0; border: 0; background: transparent; cursor: pointer; }
-    .video-hit[hidden] { display: none; }
 
     .steps { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
     .step { padding: 16px 18px; border: 2px solid var(--line); border-radius: 12px; background: #fff; font-weight: 600; color: var(--ink-2); }
@@ -124,11 +121,10 @@
     <div class="layout">
       <div>
         <div class="player">
-          <video id="video" controls playsinline preload="metadata" poster="/assets/screenshots/ley-karin.jpg" aria-label="Video de introducción a la Ley Karin, con subtítulos incluidos">
-            <source src="/assets/videos/ley-karin-introduccion.mp4" type="video/mp4" />
+          <video id="video" controls playsinline preload="metadata" poster="/assets/screenshots/ley-karin.jpg?v=2" aria-label="Video de introducción a la Ley Karin, sin narración, con música y textos en pantalla">
+            <source src="/assets/videos/ley-karin-introduccion.mp4?v=2" type="video/mp4" />
             Tu navegador no puede reproducir este video.
           </video>
-          <button id="video-hit" class="video-hit" type="button" tabindex="-1" aria-hidden="true" hidden></button>
         </div>
         <div class="actions">
           <p id="hint" class="hint">Se habilita al terminar el video.</p>
@@ -202,15 +198,12 @@
   <script>
     (function () {
       var video = document.getElementById('video');
-      var hit = document.getElementById('video-hit');
       var btn = document.getElementById('continue');
       var hint = document.getElementById('hint');
       var quiz = document.getElementById('quiz');
       var title = document.getElementById('quiz-title');
       var step1 = document.getElementById('step-1');
       var step2 = document.getElementById('step-2');
-      // Segundo en que el botón aparece dentro del video.
-      var BUTTON_AT = 58;
 
       function unlock() {
         btn.disabled = false;
@@ -285,13 +278,7 @@
         cases[0].querySelector('h3').focus({ preventScroll: true });
       });
 
-      video.addEventListener('timeupdate', function () {
-        var ready = video.currentTime >= BUTTON_AT;
-        hit.hidden = !ready;
-        if (ready) unlock();
-      });
       video.addEventListener('ended', unlock);
-      hit.addEventListener('click', openQuiz);
       btn.addEventListener('click', openQuiz);
     })();
   </script>
