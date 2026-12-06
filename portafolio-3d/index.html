@@ -174,8 +174,22 @@
     .contact :focus-visible { outline-color: #8FB0FF; }
     .skip { position: absolute; left: -9999px; }
     .skip:focus { left: 16px; top: 12px; z-index: 60; background: var(--ink); color: var(--bg); padding: 8px 12px; }
+    
+    /* Selector de idioma */
+    .menu { align-items: center; }
+    .menu .lang { display: inline-flex; align-items: center; padding: 2px; border: 1px solid rgba(23, 21, 15, 0.28); border-radius: 999px; }
+    .menu .lang > * { padding: 6px 9px 6px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 600; letter-spacing: .14em; line-height: 1; text-transform: uppercase; }
+    .menu .lang > span { background: var(--ink); color: var(--bg); }
+    .menu .lang a { color: var(--muted); }
+    .menu .lang a::after { display: none; }
+    .menu .lang a:hover { color: var(--ink); }
+    @media (max-width: 760px) {
+      .top .wrap { position: relative; }
+      .menu .lang { position: absolute; right: var(--gutter); top: 12px; }
+    }
     </style>
     <script src="/assets/consent.js?v=5" defer></script>
+    <script src="/assets/idioma.js" defer></script>
   </head>
   <body>
   <header class="top">
@@ -187,7 +201,7 @@
         <a href="/portafolio-3d/" aria-current="page">Portafolio 3D</a>
         <a href="/e-learning/">E-learning</a>
         <a href="#contacto">Contacto</a>
-        <a href="/en/3d-portfolio/" lang="en" hreflang="en" class="lang">EN</a>
+        <span class="lang" role="group" aria-label="Idioma"><span aria-current="true">ES</span><a href="/en/3d-portfolio/" lang="en" hreflang="en" aria-label="English">EN</a></span>
       </nav>
     </div>
   </header>

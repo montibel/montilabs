@@ -216,8 +216,23 @@
     .contact :focus-visible { outline-color: #8FB0FF; }
     .skip { position: absolute; left: -9999px; }
     .skip:focus { left: 16px; top: 12px; z-index: 60; background: var(--ink); color: var(--bg); padding: 8px 12px; }
+    
+    /* Selector de idioma */
+    .menu { align-items: center; }
+    .menu .lang { display: inline-flex; align-items: center; padding: 2px; border: 1px solid rgba(23, 21, 15, 0.28); border-radius: 999px; }
+    .menu .lang > * { padding: 6px 9px 6px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 600; letter-spacing: .14em; line-height: 1; text-transform: uppercase; }
+    .menu .lang > span { background: var(--ink); color: var(--bg); }
+    .menu .lang a { color: var(--muted); }
+    .menu .lang a::after { display: none; }
+    .menu .lang a:hover { color: var(--ink); }
+    @media (max-width: 760px) {
+      .top .wrap { position: relative; }
+      .menu .lang { position: absolute; right: var(--gutter); top: 12px; }
+    }
     </style>
     <script src="/assets/consent.js?v=5" defer></script>
+    <script src="/assets/proteger-videos.js" defer></script>
+    <script src="/assets/idioma.js" defer></script>
   </head>
   <body>
   <header class="top">
@@ -229,7 +244,7 @@
         <a href="/en/3d-portfolio/">3D portfolio</a>
         <a href="/en/e-learning/">E-learning</a>
         <a href="#contacto">Contact</a>
-        <a href="/" lang="es" hreflang="es" class="lang">ES</a>
+        <span class="lang" role="group" aria-label="Language"><span aria-current="true">EN</span><a href="/" lang="es" hreflang="es" aria-label="Español">ES</a></span>
       </nav>
     </div>
   </header>
@@ -262,7 +277,7 @@
           <h2>Recent <em>projects</em></h2>
         </div>
 
-        <a class="case rv" href="/assets/videos/coca-cola-animacion-producto.mp4?v=2" data-video data-title="Can in motion">
+        <a class="case rv" href="/en/video/lata/" data-video="/assets/videos/coca-cola-animacion-producto.mp4?v=2" data-title="Can in motion">
           <div class="case-media"><img src="/assets/screenshots/coca-cola-animacion-producto.jpg?v=2" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
@@ -275,7 +290,7 @@
           </div>
         </a>
 
-        <a class="case rv" href="/assets/videos/chile-es-lo-que-es.mp4?v=2" data-video data-title="Chile is what it is">
+        <a class="case rv" href="/en/video/chile-es-lo-que-es/" data-video="/assets/videos/chile-es-lo-que-es.mp4?v=2" data-title="Chile is what it is">
           <div class="case-media"><img src="/assets/screenshots/chile-es-lo-que-es.jpg" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
@@ -288,7 +303,7 @@
           </div>
         </a>
 
-        <a class="case rv" href="/assets/videos/tv-90.mp4" data-video data-title="TV 90">
+        <a class="case rv" href="/en/video/tv-90/" data-video="/assets/videos/tv-90.mp4" data-title="TV 90">
           <div class="case-media"><img src="/assets/screenshots/tv-90.jpg" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
@@ -301,7 +316,7 @@
           </div>
         </a>
 
-        <a class="case rv" href="/assets/videos/metlife-portal-intermediarios.mp4" data-video data-title="MetLife: Intermediary Portal">
+        <a class="case rv" href="/en/video/metlife/" data-video="/assets/videos/metlife-portal-intermediarios.mp4" data-title="MetLife: Intermediary Portal">
           <div class="case-media"><img src="/assets/screenshots/metlife-portal-intermediarios.jpg?v=2" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
@@ -314,7 +329,7 @@
           </div>
         </a>
 
-        <a class="case rv" href="/assets/videos/hithium.mp4" data-video data-title="Hithium">
+        <a class="case rv" href="/en/video/hithium/" data-video="/assets/videos/hithium.mp4" data-title="Hithium">
           <div class="case-media"><img src="/assets/screenshots/hithium.jpg" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
@@ -327,7 +342,7 @@
           </div>
         </a>
 
-        <a class="case rv" href="/assets/videos/ley-karin-introduccion.mp4?v=4" data-video data-title="Ley Karin">
+        <a class="case rv" href="/en/video/ley-karin/" data-video="/assets/videos/ley-karin-introduccion.mp4?v=4" data-title="Ley Karin">
           <div class="case-media"><img src="/assets/screenshots/ley-karin.jpg?v=3" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
@@ -340,7 +355,7 @@
           </div>
         </a>
 
-        <a class="case rv" href="/assets/videos/atn-hitos.mp4?v=2" data-video data-title="Hitos ATN">
+        <a class="case rv" href="/en/video/hitos-atn/" data-video="/assets/videos/atn-hitos.mp4?v=2" data-title="Hitos ATN">
           <div class="case-media"><img src="/assets/screenshots/atn-hitos.jpg?v=2" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
@@ -353,7 +368,7 @@
           </div>
         </a>
 
-        <a class="case rv" href="/assets/videos/companycare-agendar-asesoria.mp4" data-video data-title="Book a consultation">
+        <a class="case rv" href="/en/video/companycare/" data-video="/assets/videos/companycare-agendar-asesoria.mp4" data-title="Book a consultation">
           <div class="case-media"><img src="/assets/screenshots/companycare-agendar-asesoria.jpg" alt="" loading="lazy" /></div>
           <div class="case-info">
             <div>
@@ -431,7 +446,7 @@
           if (!dlg.showModal) return;
           e.preventDefault();
           t.textContent = a.dataset.title || '';
-          v.src = a.getAttribute('href');
+          v.src = a.dataset.video;
           dlg.showModal();
           v.play().catch(function () {});
         });

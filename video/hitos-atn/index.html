@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico?v=3" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hitos ATN | Montilabs</title>
+    <meta name="description" content="Línea de tiempo animada." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#F2EEE6" />
+    <link rel="canonical" href="https://montilabs.cl/video/hitos-atn/" />
+    <link rel="alternate" hreflang="es" href="https://montilabs.cl/video/hitos-atn/" />
+    <link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/hitos-atn/" />
+    <link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/hitos-atn/" />
+
+    <meta property="og:type" content="video.other" />
+    <meta property="og:url" content="https://montilabs.cl/video/hitos-atn/" />
+    <meta property="og:title" content="Hitos ATN · Montilabs" />
+    <meta property="og:description" content="Línea de tiempo animada." />
+    <meta property="og:image" content="https://montilabs.cl/assets/screenshots/atn-hitos.jpg?v=2" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:site_name" content="Montilabs" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hitos ATN · Montilabs" />
+    <meta name="twitter:description" content="Línea de tiempo animada." />
+    <meta name="twitter:image" content="https://montilabs.cl/assets/screenshots/atn-hitos.jpg?v=2" />
+
+    <link rel="preload" href="/assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+    @font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap; src: url("/assets/fonts/instrument-serif-latin-ext.woff2") format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap; src: url("/assets/fonts/instrument-serif-latin.woff2") format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Schibsted Grotesk'; font-style: normal; font-weight: 400 900; font-display: swap; src: url("/assets/fonts/schibsted-grotesk-latin-ext.woff2") format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Schibsted Grotesk'; font-style: normal; font-weight: 400 900; font-display: swap; src: url("/assets/fonts/schibsted-grotesk-latin.woff2") format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    :root { --serif: 'Instrument Serif', 'Times New Roman', serif; --sans: 'Schibsted Grotesk', system-ui, sans-serif; --bg: #F2EEE6; --ink: #17150F; --ink-2: #4A463E; --muted: #8A8377; --line: rgba(23, 21, 15, 0.14); --accent: #1E4FD8; --gutter: clamp(16px, 4vw, 56px); }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
+    .label { font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+    .top .wrap { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding-top: 20px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    .brand { font-family: var(--serif); font-size: 28px; line-height: 1; letter-spacing: -0.01em; text-decoration: none; }
+    .brand i { color: var(--accent); font-style: normal; }
+    .menu { display: flex; gap: clamp(16px, 2.6vw, 36px); }
+    .menu a { font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; color: var(--ink-2); }
+    .menu a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+    .menu { align-items: center; }
+    .menu .lang { display: inline-flex; align-items: center; padding: 2px; border: 1px solid rgba(23, 21, 15, 0.28); border-radius: 999px; }
+    .menu .lang > * { padding: 6px 9px 6px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 600; letter-spacing: .14em; line-height: 1; }
+    .menu .lang > span { background: var(--ink); color: var(--bg); }
+    .menu .lang a { color: var(--muted); }
+    .menu .lang a:hover { color: var(--ink); text-decoration: none; }
+    main { flex: 1; }
+    .head { padding-top: clamp(40px, 6vw, 80px); padding-bottom: clamp(24px, 3vw, 36px); }
+    h1 { margin: 12px 0 14px; font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 6vw, 88px); line-height: .95; letter-spacing: -0.02em; }
+    .head p { margin: 0; color: var(--ink-2); font-size: clamp(17px, 1.4vw, 20px); max-width: 48ch; }
+    .player { background: #000; }
+    .player video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+    .after { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; padding-top: clamp(32px, 4vw, 48px); padding-bottom: clamp(48px, 6vw, 80px); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 17px 32px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: 17px; font-weight: 600; line-height: 1; text-decoration: none; transition: background .25s; }
+    .btn:hover { background: var(--accent); }
+    .mail { font-family: var(--serif); font-size: clamp(24px, 2.6vw, 34px); line-height: 1; text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+    .mail span { color: var(--muted); }
+    .mail:hover { color: var(--accent); border-color: var(--accent); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-top: 22px; padding-bottom: 28px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
+    footer nav { display: flex; gap: 22px; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--ink); }
+    .wa { position: fixed; right: clamp(16px, 2.4vw, 32px); bottom: clamp(16px, 2.4vw, 32px); z-index: 40; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: #25D366; color: #fff; box-shadow: 0 10px 30px rgba(23,21,15,.22); }
+    .wa:hover { background: #1EBE5A; }
+    .wa svg { width: 30px; height: 30px; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    </style>
+    <script src="/assets/consent.js?v=5" defer></script>
+    <script src="/assets/proteger-videos.js" defer></script>
+    <script src="/assets/idioma.js" defer></script>
+  </head>
+  <body>
+  <header class="top">
+    <div class="wrap">
+      <a href="/" class="brand" aria-label="montilabs">montilabs<i>.</i></a>
+      <nav class="menu">
+        <a href="/">Ver más videos</a>
+        <span class="lang" role="group" aria-label="Idioma"><span aria-current="true">ES</span><a href="/en/video/hitos-atn/" lang="en" hreflang="en" aria-label="English">EN</a></span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap head">
+      <span class="label">ATN · Motion design</span>
+      <h1>Hitos ATN</h1>
+      <p>Línea de tiempo animada.</p>
+    </div>
+    <div class="wrap">
+      <div class="player">
+        <video controls playsinline preload="metadata" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture poster="/assets/screenshots/atn-hitos.jpg?v=2" aria-label="Hitos ATN">
+          <source src="/assets/videos/atn-hitos.mp4?v=2" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+    <div class="wrap after">
+      <a class="btn" href="/#trabajo">Ver más videos</a>
+      <a class="mail" href="mailto:hola@montilabs.cl"><span>¿Hablamos?</span> hola@montilabs.cl</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>montilabs · Santiago de Chile</span>
+      <nav>
+        <a href="https://www.instagram.com/montilabs/" rel="me noopener" target="_blank">Instagram</a>
+        <a href="/privacy.html">Privacidad</a>
+        <a href="/privacy.html#cookies" data-cookie-settings>Cookies</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/56978077231?text=Hola%2C%20vi%20tu%20video%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto." target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+</body>
+</html>

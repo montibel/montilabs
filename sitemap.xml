@@ -114,4 +114,148 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://montilabs.cl/video/lata/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/lata/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/lata/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/lata/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/lata/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/lata/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/lata/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/lata/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/video/chile-es-lo-que-es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/chile-es-lo-que-es/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/chile-es-lo-que-es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/chile-es-lo-que-es/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/chile-es-lo-que-es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/chile-es-lo-que-es/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/chile-es-lo-que-es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/chile-es-lo-que-es/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/video/tv-90/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/tv-90/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/tv-90/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/tv-90/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/tv-90/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/tv-90/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/tv-90/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/tv-90/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/video/metlife/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/metlife/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/metlife/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/metlife/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/metlife/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/metlife/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/metlife/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/metlife/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/video/hithium/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/hithium/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/hithium/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/hithium/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/hithium/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/hithium/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/hithium/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/hithium/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/video/ley-karin/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/ley-karin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/ley-karin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/ley-karin/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/ley-karin/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/ley-karin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/ley-karin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/ley-karin/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/video/hitos-atn/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/hitos-atn/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/hitos-atn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/hitos-atn/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/hitos-atn/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/hitos-atn/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/hitos-atn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/hitos-atn/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/video/companycare/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/companycare/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/companycare/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/companycare/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/companycare/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/companycare/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/companycare/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/companycare/" />
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
