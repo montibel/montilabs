@@ -440,20 +440,34 @@
     // Reproductor de video
     (function () {
       var dlg = document.getElementById('player'), v = dlg.querySelector('video'), t = document.getElementById('player-title');
-      document.querySelectorAll('[data-video]').forEach(function (a) {
+      // Al abrir un video, la barra de direcciones muestra su link propio (/video/...) para poder copiarlo y enviarlo
+      var links = document.querySelectorAll('[data-video]');
+      function open(a) {
+        t.textContent = a.dataset.title || '';
+        v.src = a.dataset.video;
+        if (!dlg.open) dlg.showModal();
+        v.play().catch(function () {});
+      }
+      links.forEach(function (a) {
         a.addEventListener('click', function (e) {
           if (!dlg.showModal) return;
           e.preventDefault();
-          t.textContent = a.dataset.title || '';
-          v.src = a.dataset.video;
-          dlg.showModal();
-          v.play().catch(function () {});
+          open(a);
+          if (history.pushState) history.pushState({ video: a.getAttribute('href') }, '', a.getAttribute('href'));
         });
       });
-      function close() { v.pause(); v.removeAttribute('src'); v.load(); dlg.close(); }
-      dlg.querySelector('[data-close]').addEventListener('click', close);
-      dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
-      dlg.addEventListener('close', function () { v.pause(); });
+      dlg.querySelector('[data-close]').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+      dlg.addEventListener('close', function () {
+        v.pause(); v.removeAttribute('src'); v.load();
+        if (history.state && history.state.video) history.back();
+      });
+      // Botón "atrás" del navegador: cierra el video; "adelante": lo vuelve a abrir
+      window.addEventListener('popstate', function (e) {
+        var href = e.state && e.state.video;
+        if (!href) { if (dlg.open) dlg.close(); return; }
+        for (var i = 0; i < links.length; i++) if (links[i].getAttribute('href') === href) return open(links[i]);
+      });
     })();
     // Reel de portada: pausa con el botón o si la persona prefiere menos movimiento
     (function () {
