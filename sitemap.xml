@@ -133,6 +133,24 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://montilabs.cl/video/alpaca-y-yacana/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/alpaca-y-yacana/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/alpaca-y-yacana/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/alpaca-y-yacana/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video/alpaca-y-yacana/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/alpaca-y-yacana/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/alpaca-y-yacana/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video/alpaca-y-yacana/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://montilabs.cl/video/chile-es-lo-que-es/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video/chile-es-lo-que-es/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video/chile-es-lo-que-es/" />
