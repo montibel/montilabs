@@ -207,10 +207,17 @@
       .top .wrap { position: relative; }
       .menu .lang { position: absolute; right: var(--gutter); top: 12px; }
     }
-    /* Formulario de cotización, sobre el reel */
+    /* Formulario de cotización: se abre desde una pestaña a la derecha */
     .reel-wrap{position:relative}
-    .cotiza{position:absolute;right:var(--gutter);top:clamp(20px,5vw,84px);width:min(440px,36vw);padding:22px 24px 24px;background:var(--bg);color:var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin:0}
-    .cotiza p{grid-column:1/-1;margin:0 0 2px;font-size:30px;line-height:1;font-weight:800;font-stretch:75%;letter-spacing:-.01em}
+    .cotiza-tab{position:fixed;right:0;top:50%;z-index:45;transform:translateY(-50%);writing-mode:vertical-rl;rotate:180deg;border:0;padding:20px 12px;background:var(--accent);color:#fff;font:600 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .25s,opacity .25s}
+    .cotiza-tab:hover{background:var(--ink)}.cotiza-tab:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+    .cotiza-tab[aria-expanded="true"]{opacity:0;pointer-events:none}
+    .cotiza-x{position:absolute;right:14px;top:14px;border:0;background:none;padding:6px;font:400 26px/1 var(--sans);color:var(--ink);cursor:pointer}
+    .cotiza-x:hover{color:var(--accent)}
+    .cotiza{position:fixed;right:0;top:50%;z-index:46;transform:translate(100%,-50%);visibility:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),visibility .45s;box-shadow:0 20px 60px rgba(23,21,15,.25);max-height:100dvh;overflow:auto;width:min(440px,100vw);padding:22px 24px 24px;background:var(--bg);color:var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin:0}
+    .cotiza.abierto{transform:translate(0,-50%);visibility:visible}
+    @media (prefers-reduced-motion: reduce){.cotiza{transition:none}}
+    .cotiza p{grid-column:1/-1;margin:0 30px 2px 0;font-size:30px;line-height:1;font-weight:800;font-stretch:75%;letter-spacing:-.01em}
     .cotiza label{display:block;font-size:13px;font-weight:600;line-height:1.3;color:var(--ink-2)}
     .cotiza .ancho{grid-column:1/-1}
     .cotiza input,.cotiza select,.cotiza textarea,.cotiza button{font-family:inherit}
@@ -221,7 +228,6 @@
     .cotiza input:focus,.cotiza textarea:focus{outline:0;border-bottom-color:var(--accent);box-shadow:0 1px 0 var(--accent)}
     .cotiza button{grid-column:1/-1;border:0;padding:14px;background:var(--accent);color:#fff;font-size:16px;font-weight:600;line-height:1;cursor:pointer;transition:background .25s}
     .cotiza button:hover{background:var(--ink)}.cotiza button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-    @media(max-width:960px){.cotiza{position:static;width:auto;padding:32px var(--gutter) 36px;border-bottom:1px solid var(--line)}}
     @media(max-width:420px){.cotiza{gap:14px}}
     </style>
     <script src="/assets/consent.js?v=5" defer></script>
@@ -255,12 +261,13 @@
       <figcaption class="label">Reel 2026</figcaption>
       <button type="button" class="reel-toggle" data-reel-toggle data-label-pause="Pausa" data-label-play="Reproducir">Pausa</button>
     </figure>
+    <button type="button" class="cotiza-tab" aria-expanded="false" aria-controls="cotiza-form">Cotiza</button>
     <form class="cotiza" id="cotiza-form" aria-label="Cotiza tu proyecto"><p>Cotiza tu proyecto</p>
       <label>Nombre<input name="n" autocomplete="name" required></label>
       <label>Mail<input name="m" type="email" autocomplete="email" required></label>
       <label class="ancho">Tipo de proyecto<select name="e"><option value="">Elegir</option><option>Video o animación</option><option>3D</option><option>E-learning</option><option>UX/UI</option><option>Otro</option></select></label>
       <label class="ancho">Mensaje<textarea name="t" required></textarea></label>
-      <button>Enviar</button></form>
+      <button>Enviar</button><button type="button" class="cotiza-x" aria-label="Cerrar">&times;</button></form>
     </div>
 
     <section id="trabajo">
@@ -481,5 +488,12 @@
     })();
   </script>
   <script>document.getElementById('cotiza-form').addEventListener('submit',function(ev){ev.preventDefault();var v=this.elements;location.href='mailto:hola@montilabs.cl?subject='+encodeURIComponent('Cotización web: '+v.n.value)+'&body='+encodeURIComponent('Nombre: '+v.n.value+'\r\nMail: '+v.m.value+'\r\nTipo de proyecto: '+v.e.value+'\r\n\r\n'+v.t.value)})</script>
+  <script>(function(){var f=document.getElementById('cotiza-form'),t=document.querySelector('.cotiza-tab'),x=f.querySelector('.cotiza-x');
+    function abrir(){f.classList.add('abierto');t.setAttribute('aria-expanded','true');setTimeout(function(){f.elements.n.focus()},50)}
+    function cerrar(){if(!f.classList.contains('abierto'))return;f.classList.remove('abierto');t.setAttribute('aria-expanded','false');t.focus()}
+    t.addEventListener('click',abrir);x.addEventListener('click',cerrar);
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar()});
+    document.addEventListener('click',function(e){if(f.classList.contains('abierto')&&!f.contains(e.target)&&e.target!==t)cerrar()});
+  })();</script>
 </body>
 </html>
