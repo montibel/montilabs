@@ -37,6 +37,42 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://montilabs.cl/video-animado/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video-animado/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/animated-video/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video-animado/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/animated-video/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/video-animado/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/animated-video/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/video-animado/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/videotutoriales/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/videotutoriales/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video-tutorials/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/videotutoriales/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://montilabs.cl/en/video-tutorials/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/videotutoriales/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/video-tutorials/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://montilabs.cl/videotutoriales/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://montilabs.cl/portafolio-3d/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://montilabs.cl/portafolio-3d/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://montilabs.cl/en/3d-portfolio/" />

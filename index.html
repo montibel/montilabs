@@ -152,6 +152,8 @@
     .svc .n { font-family: var(--serif); color: var(--muted); font-size: 18px; }
     .svc h3 { margin: 0 0 12px; font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 2.8vw, 42px); line-height: 1; }
     .svc p { margin: 0; color: var(--ink-2); max-width: 34ch; }
+    .svc-link { display: inline-block; margin-top: 16px; font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; transition: color .25s; }
+    .svc-link:hover { color: var(--accent); }
     @media (max-width: 860px) { .svc, .svc:nth-child(4), .svc:nth-child(5) { grid-column: 1 / -1; } }
 
     /* Contacto */
@@ -397,8 +399,8 @@
           <h2>Lo que <em>hago</em></h2>
         </div>
         <div class="services">
-          <div class="svc rv" id="motion"><h3>Motion design</h3><p>Animación, composición y efectos visuales.</p></div>
-          <div class="svc rv" id="video"><h3>Video</h3><p>Edición, animación y postproducción.</p></div>
+          <div class="svc rv" id="motion"><h3>Motion design</h3><p>Animación, composición y efectos visuales.</p><a class="svc-link" href="/video-animado/">Video animado para empresas →</a></div>
+          <div class="svc rv" id="video"><h3>Video</h3><p>Edición, animación y postproducción.</p><a class="svc-link" href="/videotutoriales/">Videotutoriales →</a></div>
           <div class="svc rv" id="e-learning"><h3>E-learning</h3><p>Cursos interactivos con video y quiz, en web o SCORM.</p></div>
           <div class="svc rv" id="ux-ui"><h3>UX/UI</h3><p>Interfaces y prototipos para aplicaciones.</p></div>
           <div class="svc rv" id="diseno-3d"><h3>Diseño 3D</h3><p>Modelado 3D y renderizado.</p></div>
